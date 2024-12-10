@@ -25,4 +25,6 @@ npm run build
 
 You can preview the production build with `npm run preview`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+## Deployment
+
+This application is currently deployed on Vercel, using my account and using CICD with the repo on my github account. You can view the production version of this domain by going to https://compass-website-phi.vercel.app/ until I have a domain installed with it.
