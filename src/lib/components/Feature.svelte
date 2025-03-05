@@ -18,10 +18,11 @@
 	</div>
 	<!-- prettier-ignore -->
 	<div
-		class="absolute -inset-3 rotate-[-5deg] top-[20px] bottom-[-10px] bg-cover bg-no-repeat"
+		class="absolute -inset-3 rotate-[-5deg] top-[20px] bottom-[-10px] bg-cover bg-left-bottom bg-no-repeat"
 		style="background-image: url('{backgroundImage}')"
 	></div>
 	<div
-		class="absolute inset-0 bg-gradient-to-b from-gray-800 via-gray-800/70 via-gray-800/95 to-transparent"
+		class="absolute inset-0"
+		style="background: linear-gradient(to bottom, #1f2937 0%, #1f2937 30%, rgba(30, 58, 138, 0) 100%);"
 	></div>
 </div>
