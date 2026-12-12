@@ -5,9 +5,9 @@
     <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
       Privacy Policy
     </h2>
-    <p class="text-gray-300 max-w-4xl mx-auto py-4">Your privacy is important to us. The Compass Chrome Extension does not collect, store, or access any of your personal data outside of what is necessary for the extension to function. All data used within the extension remains locally on your device and is not shared or transmitted to any external servers.</p>
-    <p class="text-gray-300 max-w-4xl mx-auto py-4">Any integration with third-party services, such as Google Calendar, follows the respective privacy policies of those services. We do not have access to or store any of the data used by these services.</p>
-    <p class="text-gray-300 max-w-4xl mx-auto py-4">If you have any concerns or questions about your privacy while using Compass, please feel free to reach out to us.</p>
-    <p class="text-gray-300 max-w-4xl mx-auto py-4">Read our full Privacy and Cookie Policy.</p>
+    <p class="text-gray-300 max-w-4xl mx-auto py-4">Your privacy is important to us. Compass has no servers of its own, so we never receive, see or store your data. Your settings are kept in your own browser.</p>
+    <p class="text-gray-300 max-w-4xl mx-auto py-4">Features such as Google Calendar, Unsplash backgrounds, Jira and GitHub talk directly to those services from your browser. Google Calendar access is read-only and only used to show today's meetings on your New Tab page.</p>
+    <p class="text-gray-300 max-w-4xl mx-auto py-4">There are no analytics, tracking, adverts or cookies, and we never sell or share data.</p>
+    <p class="text-gray-300 max-w-4xl mx-auto py-4"><a href="/privacy" class="text-blue-400 hover:text-blue-300 underline">Read the full Privacy Policy</a>.</p>
   </div>
 </section>
