@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Header from '$lib/components/Header.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
 	const lastUpdated: string = '12 December 2026';
@@ -11,11 +12,13 @@
 </svelte:head>
 
 <div class="min-h-screen bg-black font-sans text-white">
-	<main class="container mx-auto px-4 py-16">
-		<a href="/" class="text-blue-400 hover:text-blue-300">&larr; Back to Compass</a>
+	<Header compact />
 
-		<article class="prose prose-invert mt-8 max-w-3xl prose-a:text-blue-400">
-			<h1>Privacy Policy</h1>
+	<main class="bg-gradient-to-br from-blue-900 to-black px-8 py-16">
+		<article class="prose prose-invert mx-auto max-w-3xl prose-a:text-blue-400">
+			<a href="/" class="no-underline hover:text-blue-300">&larr; Back to Compass</a>
+
+			<h1 class="mt-8">Privacy Policy</h1>
 			<p><em>Last updated: {lastUpdated}</em></p>
 
 			<p>

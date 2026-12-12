@@ -1,7 +1,14 @@
-<script lang="ts"></script>
+<script lang="ts">
+	interface Props {
+		/** Shorter header for inner pages, with the title linking home. */
+		compact?: boolean;
+	}
+
+	let { compact = false }: Props = $props();
+</script>
 
 <!-- <header class="relative bg-gradient-to-br from-blue-900 to-black py-16"> -->
-<header class="relative overflow-hidden bg-black py-52">
+<header class="relative overflow-hidden bg-black {compact ? 'py-24' : 'py-52'}">
 	<!-- Background Image Container -->
 	<div
 		class="absolute inset-0 -rotate-[5] scale-125 bg-cover bg-center opacity-60"
@@ -13,7 +20,11 @@
 		<!-- Text Content -->
 		<div class="z-10 ml-auto w-1/2 text-center">
 			<h1 class="text-4xl font-bold text-white md:text-6xl">
-				Meet <span class="text-blue-400">Compass</span>
+				{#if compact}
+					<a href="/">Meet <span class="text-blue-400">Compass</span></a>
+				{:else}
+					Meet <span class="text-blue-400">Compass</span>
+				{/if}
 			</h1>
 			<p class="mt-4 text-lg text-gray-300 md:text-2xl">
 				Your ultimate productivity tool for Chrome.
