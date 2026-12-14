@@ -30,7 +30,7 @@
 				Your ultimate productivity tool for Chrome.
 			</p>
 			<a
-				href="https://chrome.google.com/webstore/"
+				href="https://chromewebstore.google.com/detail/igbnjcgkibljjbfcaincabedjfhcnpdc"
 				class="mt-8 inline-block rounded-full bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-500"
 			>
 				Download Now
