@@ -2,7 +2,7 @@
 	import Header from '$lib/components/Header.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
-	const lastUpdated: string = '12 December 2026';
+	const lastUpdated: string = '15 December 2026';
 	const contactEmail: string = 'support@compassbrowserextension.co.uk';
 </script>
 
@@ -87,6 +87,57 @@
 					target="_blank"
 					rel="noopener noreferrer">Google API Services User Data Policy</a
 				>, including the Limited Use requirements.
+			</p>
+
+			<h2>How your data is protected</h2>
+			<p>Compass protects sensitive data, including your Google user data, in these ways:</p>
+			<ul>
+				<li>
+					<strong>No servers:</strong> Compass has no backend and no database. Your data is never
+					sent to us, so there is no central store of user data that could be breached.
+				</li>
+				<li>
+					<strong>Encryption in transit:</strong> every request Compass makes (to Google, Unsplash,
+					Jira and GitHub) uses HTTPS, so data is encrypted with TLS while it travels between your
+					browser and the service.
+				</li>
+				<li>
+					<strong>Calendar data is never stored:</strong> calendar events are only held in memory
+					while your New Tab page is open. They are never written to storage, logged or sent
+					anywhere else.
+				</li>
+				<li>
+					<strong>Sign-in tokens:</strong> Google access tokens are issued and managed by Chrome's
+					identity system. Compass does not save them, and they expire after a short time. Your Jira
+					and GitHub tokens are kept only in Compass's local storage on your device (never synced)
+					and are only sent to Jira or GitHub.
+				</li>
+				<li>
+					<strong>Isolated storage:</strong> Chrome keeps each extension's storage separate. Websites
+					and other extensions cannot read Compass's data. If Chrome Sync is on, synced settings are
+					protected by your Google account and encrypted in transit, and you can add a sync
+					passphrase to encrypt them end to end.
+				</li>
+				<li>
+					<strong>Least privilege:</strong> Compass only asks for read-only calendar access, and only
+					reads today's events.
+				</li>
+				<li>
+					<strong>No human access:</strong> the developer has no access to your data. Nobody reads
+					your Google user data.
+				</li>
+				<li>
+					<strong>No remote code:</strong> all of Compass's code is packaged with the extension and
+					reviewed by the Chrome Web Store. It does not download or run code from elsewhere.
+				</li>
+				<li>
+					<strong>You stay in control:</strong> you can revoke Google access or delete all stored
+					data at any time (see below).
+				</li>
+			</ul>
+			<p>
+				If you find a security issue, please email
+				<a href="mailto:{contactEmail}">{contactEmail}</a>.
 			</p>
 
 			<h2>Third-party services</h2>
