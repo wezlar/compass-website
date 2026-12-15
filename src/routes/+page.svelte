@@ -5,6 +5,8 @@
 	import PromoVideo from '$lib/components/PromoVideo.svelte';
 	import Screenshots from '$lib/components/Screenshots.svelte';
 	import SetupGuide from '$lib/components/SetupGuide.svelte';
+	import Faq from '$lib/components/Faq.svelte';
+	import { faqs } from '$lib/faqs';
 	import PrivacyBanner from '$lib/components/PrivacyBanner.svelte';
 	import Footer from '$lib/components/Footer.svelte';
 
@@ -26,8 +28,24 @@
 		image,
 		offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' }
 	};
-	const structuredDataTag =
-		`<script type="application/ld+json">${JSON.stringify(structuredData)}</` + 'script>';
+	/** FAQ markup lets search results show the answers directly. */
+	const faqData = {
+		'@context': 'https://schema.org',
+		'@type': 'FAQPage',
+		mainEntity: faqs.map((faq) => ({
+			'@type': 'Question',
+			name: faq.question,
+			acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+		}))
+	};
+
+	/**
+	 * @param data structured data object
+	 * @returns a JSON-LD script tag
+	 */
+	const jsonLd = (data: object): string =>
+		`<script type="application/ld+json">${JSON.stringify(data)}</` + 'script>';
+	const structuredDataTag = jsonLd(structuredData) + jsonLd(faqData);
 </script>
 
 <svelte:head>
@@ -72,6 +90,9 @@
 
 	<!-- Setup Guide -->
 	<SetupGuide />
+
+	<!-- FAQ -->
+	<Faq />
 
 	<!-- Privacy Policy -->
 	<PrivacyBanner />
