@@ -2,11 +2,57 @@
 	import Header from '$lib/components/Header.svelte';
 	import IntroductionBanner from '$lib/components/IntroductionBanner.svelte';
 	import Features from '$lib/components/Features.svelte';
+	import PromoVideo from '$lib/components/PromoVideo.svelte';
 	import Screenshots from '$lib/components/Screenshots.svelte';
 	import SetupGuide from '$lib/components/SetupGuide.svelte';
 	import PrivacyBanner from '$lib/components/PrivacyBanner.svelte';
 	import Footer from '$lib/components/Footer.svelte';
+
+	const siteUrl = 'https://www.compassbrowserextension.co.uk';
+	const title = 'Compass | A productive new tab page for Chrome';
+	const description =
+		'Compass replaces your Chrome new tab with a calm dashboard: meetings, to-dos, Jira tickets, GitHub reviews, a focus timer and countdowns. Free, with no tracking.';
+	const image = `${siteUrl}/og-image.jpg`;
+
+	/** Structured data so search engines know this page describes a browser extension. */
+	const structuredData = {
+		'@context': 'https://schema.org',
+		'@type': 'SoftwareApplication',
+		name: 'Compass',
+		applicationCategory: 'BrowserApplication',
+		operatingSystem: 'Chrome',
+		description,
+		url: siteUrl,
+		image,
+		offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' }
+	};
+	const structuredDataTag =
+		`<script type="application/ld+json">${JSON.stringify(structuredData)}</` + 'script>';
 </script>
+
+<svelte:head>
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<link rel="canonical" href="{siteUrl}/" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Compass" />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:url" content="{siteUrl}/" />
+	<meta property="og:image" content={image} />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:locale" content="en_GB" />
+
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content={title} />
+	<meta name="twitter:description" content={description} />
+	<meta name="twitter:image" content={image} />
+
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+	{@html structuredDataTag}
+</svelte:head>
 
 <div class="bg-black font-sans text-white">
 	<!-- Hero Section -->
@@ -15,12 +61,14 @@
 	<!-- Features Section -->
 	<Features />
 
+	<!-- Promo Video -->
+	<PromoVideo />
+
 	<!-- Introduction Banner -->
 	<IntroductionBanner />
 
 	<!-- Screenshot Section -->
-	<!-- waiting until live and we have better screenshots -->
-	<!-- <Screenshots /> -->
+	<Screenshots />
 
 	<!-- Setup Guide -->
 	<SetupGuide />

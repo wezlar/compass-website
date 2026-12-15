@@ -3,8 +3,18 @@
 		title: string;
 		description: string;
 		backgroundImage: string;
+		/** CSS background-position for the image. Defaults to the bottom left corner. */
+		backgroundPosition?: string;
+		/** CSS background-size, e.g. "250%" to zoom into part of a screenshot. Defaults to cover. */
+		backgroundSize?: string;
 	}
-	let { title, description, backgroundImage }: Props = $props();
+	let {
+		title,
+		description,
+		backgroundImage,
+		backgroundPosition = 'left bottom',
+		backgroundSize = 'cover'
+	}: Props = $props();
 </script>
 
 <div
@@ -18,8 +28,8 @@
 	</div>
 	<!-- prettier-ignore -->
 	<div
-		class="absolute -inset-3 rotate-[-5deg] top-[20px] bottom-[-10px] bg-cover bg-left-bottom bg-no-repeat"
-		style="background-image: url('{backgroundImage}')"
+		class="absolute -inset-3 rotate-[-5deg] top-[20px] bottom-[-10px] bg-no-repeat"
+		style="background-image: url('{backgroundImage}'); background-position: {backgroundPosition}; background-size: {backgroundSize}"
 	></div>
 	<div
 		class="absolute inset-0"
