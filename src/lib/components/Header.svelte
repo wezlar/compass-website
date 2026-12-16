@@ -12,23 +12,30 @@
 	<!-- Background Image Container -->
 	<div
 		class="absolute inset-0 -rotate-[5] scale-125 bg-cover bg-center opacity-60"
-		style="background-image: url('https://images.unsplash.com/photo-1495153003981-0945a0a25e46?q=80&w=3346&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"
+		style="background-image: url('/hero.jpg');"
 	></div>
 
 	<!-- Content Container -->
 	<div class="container relative mx-auto flex h-full items-center px-4">
 		<!-- Text Content -->
 		<div class="z-10 ml-auto w-1/2 text-center">
-			<h1 class="text-4xl font-bold text-white md:text-6xl">
-				{#if compact}
+			{#if compact}
+				<!-- Inner pages have their own h1, so the site name is not a heading here. -->
+				<p class="text-4xl font-bold text-white md:text-6xl">
 					<a href="/">Meet <span class="text-blue-400">Compass</span></a>
-				{:else}
+				</p>
+				<p class="mt-4 text-lg text-gray-300 md:text-2xl">A productive new tab page for Chrome.</p>
+			{:else}
+				<h1 class="text-4xl font-bold text-white md:text-6xl">
 					Meet <span class="text-blue-400">Compass</span>
-				{/if}
-			</h1>
-			<p class="mt-4 text-lg text-gray-300 md:text-2xl">
-				Your ultimate productivity tool for Chrome.
-			</p>
+					<span class="mt-4 block text-lg font-normal text-gray-300 md:text-2xl">
+						A productive new tab page for Chrome.
+					</span>
+				</h1>
+				<p class="mt-4 text-gray-300 md:text-lg">
+					Meetings, to-dos, Jira tickets and GitHub reviews on one calm page.
+				</p>
+			{/if}
 			<a
 				href="https://chromewebstore.google.com/detail/igbnjcgkibljjbfcaincabedjfhcnpdc"
 				class="mt-8 inline-block rounded-full bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-500"

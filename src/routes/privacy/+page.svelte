@@ -9,6 +9,14 @@
 <svelte:head>
 	<title>Privacy Policy | Compass</title>
 	<meta name="description" content="How the Compass Chrome extension handles your data." />
+	<link rel="canonical" href="https://www.compassbrowserextension.co.uk/privacy" />
+	<meta property="og:type" content="article" />
+	<meta property="og:site_name" content="Compass" />
+	<meta property="og:title" content="Privacy Policy | Compass" />
+	<meta property="og:description" content="How the Compass Chrome extension handles your data." />
+	<meta property="og:url" content="https://www.compassbrowserextension.co.uk/privacy" />
+	<meta property="og:image" content="https://www.compassbrowserextension.co.uk/og-image.jpg" />
+	<meta name="twitter:card" content="summary_large_image" />
 </svelte:head>
 
 <div class="min-h-screen bg-black font-sans text-white">
