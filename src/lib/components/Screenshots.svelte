@@ -13,8 +13,8 @@
 		},
 		{
 			src: '/screenshots/5-github.jpg',
-			alt: 'Compass showing upcoming meetings and GitHub pull requests waiting for review',
-			caption: 'Meetings and pull requests at a glance'
+			alt: 'Compass showing upcoming meetings, Jira tickets and your own GitHub pull requests marked ready to merge',
+			caption: 'Meetings, tickets and pull requests at a glance'
 		},
 		{
 			src: '/screenshots/2-pomodoro.jpg',
@@ -30,6 +30,11 @@
 			src: '/screenshots/4-whats-new.jpg',
 			alt: "Compass What's new panel listing the latest release notes",
 			caption: "See what's new after each update"
+		},
+		{
+			src: '/screenshots/6-small-window.jpg',
+			alt: 'Two narrow browser windows showing Compass with one column open at a time, switched with an arrow button',
+			caption: 'Fits smaller windows, one column at a time'
 		}
 	];
 </script>
@@ -39,7 +44,8 @@
 		<h2 class="mb-8 text-center text-3xl font-bold md:text-4xl">Screenshots</h2>
 		<div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 md:grid-cols-2">
 			{#each screenshots as screenshot, index (screenshot.src)}
-				<figure class={index === 0 ? 'md:col-span-2' : ''}>
+				<!-- First and last span both columns, so the four between pair up. -->
+				<figure class={index === 0 || index === screenshots.length - 1 ? 'md:col-span-2' : ''}>
 					<img
 						src={screenshot.src}
 						alt={screenshot.alt}
