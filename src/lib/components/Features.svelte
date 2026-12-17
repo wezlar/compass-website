@@ -15,7 +15,7 @@
 			description:
 				"See today's Google Calendar meetings, highlighted as they get close, with one click to join the call.",
 			backgroundImage: '/screenshots/5-github.jpg',
-			backgroundPosition: '100% 18%',
+			backgroundPosition: '100% 0%',
 			backgroundSize: '260%'
 		},
 		{
