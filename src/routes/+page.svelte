@@ -26,7 +26,16 @@
 		description,
 		url: siteUrl,
 		image,
-		offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' }
+		offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' },
+		author: {
+			'@type': 'Person',
+			name: 'Dean Pugh',
+			url: 'https://www.deanpugh.com',
+			sameAs: [
+				'https://www.linkedin.com/in/dean-pugh-74996b9b',
+				'https://www.instagram.com/wezlar11'
+			]
+		}
 	};
 	/** FAQ markup lets search results show the answers directly. */
 	const faqData = {
